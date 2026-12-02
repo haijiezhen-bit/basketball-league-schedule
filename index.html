@@ -8,7 +8,10 @@
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif; background: #f4f1ec; color: #1f1a17; line-height: 1.6; }
   .wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 40px; }
-  header { text-align: center; padding: 28px 0 8px; }
+  .topnav { position: sticky; top: 0; z-index: 10; display: flex; justify-content: center; gap: 8px; padding: 10px 0; background: rgba(244,241,236,.96); backdrop-filter: blur(8px); }
+  .topnav a { border: 1px solid #d8d2cb; background: #fff; color: #4a443f; padding: 7px 22px; font-size: 15px; font-weight: 600; text-decoration: none; border-radius: 20px; }
+  .topnav a.active { background: #c2410c; border-color: #c2410c; color: #fff; }
+  header { text-align: center; padding: 20px 0 8px; }
   header .ball { font-size: 40px; }
   h1 { font-size: 30px; margin: 6px 0 2px; }
   header .sub { color: #6b625c; font-size: 15px; }
@@ -53,6 +56,11 @@
 </head>
 <body>
 <div class="wrap">
+  <nav class="topnav" aria-label="Main">
+    <a class="active" href="./"><span data-zh>赛程</span><span data-en>Schedule</span></a>
+    <a href="archive/"><span data-zh>历史</span><span data-en>Archive</span></a>
+  </nav>
+
   <header>
     <div class="ball">🏀</div>
     <h1><span data-zh>篮球联赛赛程</span><span data-en>Basketball League Schedule</span></h1>
@@ -75,10 +83,10 @@
 
   <h2><span data-zh>全部赛程</span><span data-en>All Bookings</span></h2>
   <div class="tabs">
-    <button class="tab-btn active" data-month="2026-11" onclick="showMonth('2026-11')"><span data-zh>2026年11月</span><span data-en>Nov 2026</span></button>
-    <button class="tab-btn" data-month="2026-12" onclick="showMonth('2026-12')"><span data-zh>2026年12月</span><span data-en>Dec 2026</span></button>
+    <button class="tab-btn" data-month="2026-11" onclick="showMonth('2026-11')"><span data-zh>2026年11月</span><span data-en>Nov 2026</span></button>
+    <button class="tab-btn active" data-month="2026-12" onclick="showMonth('2026-12')"><span data-zh>2026年12月</span><span data-en>Dec 2026</span></button>
   </div>
-  <div class="month-panel active" data-month="2026-11">
+  <div class="month-panel" data-month="2026-11">
   <table>
     <tr>
       <th><span data-zh>日期</span><span data-en>Date</span></th>
@@ -97,7 +105,7 @@
   </table>
   <div class="month-total"><span data-zh>2026年11月小计：$565.95（7 场）</span><span data-en>Nov 2026 subtotal: $565.95 (7 bookings)</span></div>
   </div>
-  <div class="month-panel" data-month="2026-12">
+  <div class="month-panel active" data-month="2026-12">
   <table>
     <tr>
       <th><span data-zh>日期</span><span data-en>Date</span></th>
@@ -136,7 +144,7 @@
     <div><span data-zh>⏱️ 请提前几分钟到场热身，准时开打。</span><span data-en>⏱️ Arrive a few minutes early to warm up; games start on time.</span></div>
   </div>
 
-  <footer><span data-zh>最后更新：2026年11月30日</span><span data-en>Last updated: Nov 30, 2026</span></footer>
+  <footer><span data-zh>最后更新：2026年12月2日</span><span data-en>Last updated: Dec 2, 2026</span></footer>
 </div>
 <script>
   function setLang(l) {
