@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>历史档案 | Basketball League Archive</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif; background: #f4f1ec; color: #1f1a17; line-height: 1.6; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 20px 16px 40px; }
+  .topnav { position: sticky; top: 0; z-index: 10; display: flex; justify-content: center; gap: 8px; padding: 10px 0; background: rgba(244,241,236,.96); backdrop-filter: blur(8px); }
+  .topnav a { border: 1px solid #d8d2cb; background: #fff; color: #4a443f; padding: 7px 22px; font-size: 15px; font-weight: 600; text-decoration: none; border-radius: 20px; }
+  .topnav a.active { background: #c2410c; border-color: #c2410c; color: #fff; }
+  header { text-align: center; padding: 20px 0 8px; }
+  header .ball { font-size: 40px; }
+  h1 { font-size: 30px; margin: 6px 0 2px; }
+  header .sub { color: #6b625c; font-size: 15px; }
+  .lang { text-align: center; margin: 14px 0 22px; }
+  .lang button { border: 1px solid #d8d2cb; background: #fff; color: #4a443f; padding: 6px 18px; font-size: 14px; cursor: pointer; border-radius: 20px; margin: 0 4px; }
+  .lang button.active { background: #c2410c; border-color: #c2410c; color: #fff; }
+  .archive-card { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive-card img { display: block; width: 100%; height: auto; }
+  .caption { padding: 16px 18px 18px; }
+  .caption .date { color: #c2410c; font-size: 15px; font-weight: 700; }
+  .caption .title { font-size: 21px; font-weight: 700; margin-top: 2px; }
+  footer { text-align: center; color: #9a938c; font-size: 13px; margin-top: 30px; }
+  [data-en] { display: none; }
+  body.en [data-zh] { display: none; }
+  body.en [data-en] { display: block; }
+  body.en span[data-en] { display: inline; }
+  span[data-zh] { display: inline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="topnav" aria-label="Main">
+    <a href="../"><span data-zh>赛程</span><span data-en>Schedule</span></a>
+    <a class="active" href="./"><span data-zh>历史</span><span data-en>Archive</span></a>
+  </nav>
+
+  <header>
+    <div class="ball">🏀</div>
+    <h1><span data-zh>历史档案</span><span data-en>Archive</span></h1>
+    <div class="sub"><span data-zh>哥伦布篮球联赛 · 往届锦标赛</span><span data-en>Columbus Basketball League · Past Tournaments</span></div>
+  </header>
+
+  <div class="lang">
+    <button id="btn-zh" class="active" onclick="setLang('zh')">中文</button>
+    <button id="btn-en" onclick="setLang('en')">English</button>
+  </div>
+
+  <figure class="archive-card">
+    <img src="may-2026-tournament.jpg" alt="2026年5月锦标赛合影 / May 2026 tournament group photo">
+    <figcaption class="caption">
+      <div class="date"><span data-zh>2026年5月</span><span data-en>May 2026</span></div>
+      <div class="title"><span data-zh>上届锦标赛</span><span data-en>Last Tournament</span></div>
+    </figcaption>
+  </figure>
+
+  <footer><span data-zh>哥伦布篮球联赛</span><span data-en>Columbus Basketball League</span></footer>
+</div>
+<script>
+  function setLang(l) {
+    document.body.classList.toggle('en', l === 'en');
+    document.getElementById('btn-zh').classList.toggle('active', l === 'zh');
+    document.getElementById('btn-en').classList.toggle('active', l === 'en');
+  }
+</script>
+</body>
+</html>
