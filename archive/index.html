@@ -18,17 +18,24 @@
   .lang { text-align: center; margin: 14px 0 22px; }
   .lang button { border: 1px solid #d8d2cb; background: #fff; color: #4a443f; padding: 6px 18px; font-size: 14px; cursor: pointer; border-radius: 20px; margin: 0 4px; }
   .lang button.active { background: #c2410c; border-color: #c2410c; color: #fff; }
+  .archive-date { margin-bottom: 34px; }
+  .archive-date h2 { font-size: 20px; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 2px solid #e5ddd5; }
+  .photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .photo-grid.single { grid-template-columns: 1fr; }
   .archive-card { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive-card a { display: block; }
   .archive-card img { display: block; width: 100%; height: auto; }
-  .caption { padding: 16px 18px 18px; }
-  .caption .date { color: #c2410c; font-size: 15px; font-weight: 700; }
-  .caption .title { font-size: 21px; font-weight: 700; margin-top: 2px; }
+  .photo-grid:not(.single) .archive-card img { aspect-ratio: 4 / 3; object-fit: cover; }
   footer { text-align: center; color: #9a938c; font-size: 13px; margin-top: 30px; }
   [data-en] { display: none; }
   body.en [data-zh] { display: none; }
   body.en [data-en] { display: block; }
   body.en span[data-en] { display: inline; }
   span[data-zh] { display: inline; }
+  @media (max-width: 640px) {
+    .photo-grid { grid-template-columns: 1fr; }
+    .photo-grid:not(.single) .archive-card img { aspect-ratio: auto; object-fit: initial; }
+  }
 </style>
 </head>
 <body>
@@ -41,7 +48,7 @@
   <header>
     <div class="ball">🏀</div>
     <h1><span data-zh>历史档案</span><span data-en>Archive</span></h1>
-    <div class="sub"><span data-zh>哥伦布篮球联赛 · 往届锦标赛</span><span data-en>Columbus Basketball League · Past Tournaments</span></div>
+    <div class="sub"><span data-zh>哥伦布篮球联赛 · 历年合照</span><span data-en>Columbus Basketball League · Group Photos</span></div>
   </header>
 
   <div class="lang">
@@ -49,13 +56,47 @@
     <button id="btn-en" onclick="setLang('en')">English</button>
   </div>
 
-  <figure class="archive-card">
-    <img src="may-2026-tournament.jpg" alt="2026年5月锦标赛合影 / May 2026 tournament group photo">
-    <figcaption class="caption">
-      <div class="date"><span data-zh>2026年5月</span><span data-en>May 2026</span></div>
-      <div class="title"><span data-zh>上届锦标赛</span><span data-en>Last Tournament</span></div>
-    </figcaption>
-  </figure>
+  <section class="archive-date">
+    <h2><span data-zh>2026年8月29日</span><span data-en>August 29, 2026</span></h2>
+    <div class="photo-grid single">
+      <figure class="archive-card">
+        <a href="2026-08-29-group.jpg"><img src="2026-08-29-group.jpg" alt="2026年8月29日合照 / August 29, 2026 group photo"></a>
+      </figure>
+    </div>
+  </section>
+
+  <section class="archive-date">
+    <h2><span data-zh>2026年2月28日</span><span data-en>February 28, 2026</span></h2>
+    <div class="photo-grid">
+      <figure class="archive-card">
+        <a href="2026-02-28-group.jpg"><img src="2026-02-28-group.jpg" alt="2026年2月28日合照 / February 28, 2026 group photo"></a>
+      </figure>
+      <figure class="archive-card">
+        <a href="2026-02-28-medals.jpg"><img src="2026-02-28-medals.jpg" alt="2026年2月28日奖牌合照 / February 28, 2026 medal photo"></a>
+      </figure>
+    </div>
+  </section>
+
+  <section class="archive-date">
+    <h2><span data-zh>2025年8月23日</span><span data-en>August 23, 2025</span></h2>
+    <div class="photo-grid">
+      <figure class="archive-card">
+        <a href="2025-08-23-white-team.jpg"><img src="2025-08-23-white-team.jpg" alt="2025年8月23日白队合照 / August 23, 2025 white team photo"></a>
+      </figure>
+      <figure class="archive-card">
+        <a href="2025-08-23-black-team.jpg"><img src="2025-08-23-black-team.jpg" alt="2025年8月23日黑队合照 / August 23, 2025 black team photo"></a>
+      </figure>
+    </div>
+  </section>
+
+  <section class="archive-date">
+    <h2><span data-zh>2023年6月3日</span><span data-en>June 3, 2023</span></h2>
+    <div class="photo-grid single">
+      <figure class="archive-card">
+        <a href="2023-06-03-group.jpg"><img src="2023-06-03-group.jpg" alt="2023年6月3日合照 / June 3, 2023 group photo"></a>
+      </figure>
+    </div>
+  </section>
 
   <footer><span data-zh>哥伦布篮球联赛</span><span data-en>Columbus Basketball League</span></footer>
 </div>
