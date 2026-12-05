@@ -25,6 +25,9 @@
   .badge { display: inline-block; font-size: 13px; font-weight: 700; padding: 2px 10px; border-radius: 20px; margin-top: 8px; }
   .badge.comp { background: #fee2e2; color: #b91c1c; }
   .badge.casual { background: #dcfce7; color: #15803d; }
+  .guest { margin-top: 10px; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+  .guest input[type="checkbox"] { width: 18px; height: 18px; accent-color: #c2410c; }
+  td .guest { margin-top: 0; font-size: 14px; }
   table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 14px; }
   th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #f0ebe6; }
   th { background: #faf7f4; color: #6b625c; font-weight: 600; }
@@ -79,6 +82,7 @@
     <div class="meta"><span data-zh>下午 4:00–6:00 · McDonald 篮球场 1号场 · Anheuser Busch 体育公园</span><span data-en>4:00–6:00 PM · McDonald Basketball Court 1 · Anheuser Busch Sports Park</span></div>
     <div class="meta"><span data-zh>场地费 $80.85（已付）</span><span data-en>Court rental $80.85 (paid)</span></div>
     <span class="badge comp"><span data-zh>竞技</span><span data-en>Competitive</span></span>
+    <label class="guest"><input type="checkbox" disabled><span data-zh>额外访客名额：可用</span><span data-en>Extra guest spot: Available</span></label>
   </div>
 
   <div class="card">
@@ -86,6 +90,7 @@
     <div class="meta"><span data-zh>下午 6:00–8:00 · McDonald 篮球场 3号场 · Anheuser Busch 体育公园</span><span data-en>6:00–8:00 PM · McDonald Basketball Court 3 · Anheuser Busch Sports Park</span></div>
     <div class="meta"><span data-zh>场地费 $80.85（已付）</span><span data-en>Court rental $80.85 (paid)</span></div>
     <span class="badge casual"><span data-zh>休闲</span><span data-en>Casual</span></span>
+    <label class="guest"><input type="checkbox" disabled><span data-zh>额外访客名额：可用</span><span data-en>Extra guest spot: Available</span></label>
   </div>
 
   <div class="card">
@@ -93,6 +98,7 @@
     <div class="meta"><span data-zh>下午 4:00–6:00 · McDonald 篮球场 3号场 · Anheuser Busch 体育公园</span><span data-en>4:00–6:00 PM · McDonald Basketball Court 3 · Anheuser Busch Sports Park</span></div>
     <div class="meta"><span data-zh>场地费 $80.85（已付）</span><span data-en>Court rental $80.85 (paid)</span></div>
     <span class="badge comp"><span data-zh>竞技</span><span data-en>Competitive</span></span>
+    <label class="guest"><input type="checkbox" disabled checked><span data-zh>额外访客名额：已定（Haijie 的访客）</span><span data-en>Extra guest spot: Taken (guest by Haijie)</span></label>
   </div>
 
   <h2><span data-zh>全部赛程</span><span data-en>All Bookings</span></h2>
@@ -107,15 +113,16 @@
       <th><span data-zh>时间</span><span data-en>Time</span></th>
       <th><span data-zh>场地</span><span data-en>Court</span></th>
       <th><span data-zh>类型</span><span data-en>Type</span></th>
+      <th><span data-zh>访客</span><span data-en>Guest</span></th>
       <th><span data-zh>费用</span><span data-en>Cost</span></th>
     </tr>
-    <tr><td><span data-zh>11月7日周六</span><span data-en>Sat, Nov 7</span></td><td>4:00–6:00 PM</td><td><span data-zh>3号场</span><span data-en>Court 3</span></td><td><span data-zh>竞技</span><span data-en>Competitive</span></td><td>$80.85</td></tr>
-    <tr><td><span data-zh>11月8日周日</span><span data-en>Sun, Nov 8</span></td><td>4:00–6:00 PM</td><td><span data-zh>1号场</span><span data-en>Court 1</span></td><td><span data-zh>休闲</span><span data-en>Casual</span></td><td>$80.85</td></tr>
-    <tr><td><span data-zh>11月15日周日</span><span data-en>Sun, Nov 15</span></td><td>4:00–6:00 PM</td><td><span data-zh>1号场</span><span data-en>Court 1</span></td><td><span data-zh>竞技</span><span data-en>Competitive</span></td><td>$80.85</td></tr>
-    <tr><td><span data-zh>11月20日周五</span><span data-en>Fri, Nov 20</span></td><td>6:00–8:00 PM</td><td><span data-zh>3号场</span><span data-en>Court 3</span></td><td><span data-zh>休闲</span><span data-en>Casual</span></td><td>$80.85</td></tr>
-    <tr><td><span data-zh>11月22日周日</span><span data-en>Sun, Nov 22</span></td><td>4:00–6:00 PM</td><td><span data-zh>1号场</span><span data-en>Court 1</span></td><td><span data-zh>竞技</span><span data-en>Competitive</span></td><td>$80.85</td></tr>
-    <tr><td><span data-zh>11月25日周三</span><span data-en>Wed, Nov 25</span></td><td>6:00–8:00 PM</td><td><span data-zh>3号场</span><span data-en>Court 3</span></td><td><span data-zh>休闲</span><span data-en>Casual</span></td><td>$80.85</td></tr>
-    <tr><td><span data-zh>11月29日周日</span><span data-en>Sun, Nov 29</span></td><td>2:00–4:00 PM</td><td><span data-zh>2号场</span><span data-en>Court 2</span></td><td><span data-zh>竞技</span><span data-en>Competitive</span></td><td>$80.85</td></tr>
+    <tr><td><span data-zh>11月7日周六</span><span data-en>Sat, Nov 7</span></td><td>4:00–6:00 PM</td><td><span data-zh>3号场</span><span data-en>Court 3</span></td><td><span data-zh>竞技</span><span data-en>Competitive</span></td><td><label class="guest"><input type="checkbox" disabled><span data-zh>额外访客名额：可用</span><span data-en>Extra guest spot: Available</span></label></td><td>$80.85</td></tr>
+    <tr><td><span data-zh>11月8日周日</span><span data-en>Sun, Nov 8</span></td><td>4:00–6:00 PM</td><td><span data-zh>1号场</span><span data-en>Court 1</span></td><td><span data-zh>休闲</span><span data-en>Casual</span></td><td><label class="guest"><input type="checkbox" disabled><span data-zh>额外访客名额：可用</span><span data-en>Extra guest spot: Available</span></label></td><td>$80.85</td></tr>
+    <tr><td><span data-zh>11月15日周日</span><span data-en>Sun, Nov 15</span></td><td>4:00–6:00 PM</td><td><span data-zh>1号场</span><span data-en>Court 1</span></td><td><span data-zh>竞技</span><span data-en>Competitive</span></td><td><label class="guest"><input type="checkbox" disabled><span data-zh>额外访客名额：可用</span><span data-en>Extra guest spot: Available</span></label></td><td>$80.85</td></tr>
+    <tr><td><span data-zh>11月20日周五</span><span data-en>Fri, Nov 20</span></td><td>6:00–8:00 PM</td><td><span data-zh>3号场</span><span data-en>Court 3</span></td><td><span data-zh>休闲</span><span data-en>Casual</span></td><td><label class="guest"><input type="checkbox" disabled><span data-zh>额外访客名额：可用</span><span data-en>Extra guest spot: Available</span></label></td><td>$80.85</td></tr>
+    <tr><td><span data-zh>11月22日周日</span><span data-en>Sun, Nov 22</span></td><td>4:00–6:00 PM</td><td><span data-zh>1号场</span><span data-en>Court 1</span></td><td><span data-zh>竞技</span><span data-en>Competitive</span></td><td><label class="guest"><input type="checkbox" disabled><span data-zh>额外访客名额：可用</span><span data-en>Extra guest spot: Available</span></label></td><td>$80.85</td></tr>
+    <tr><td><span data-zh>11月25日周三</span><span data-en>Wed, Nov 25</span></td><td>6:00–8:00 PM</td><td><span data-zh>3号场</span><span data-en>Court 3</span></td><td><span data-zh>休闲</span><span data-en>Casual</span></td><td><label class="guest"><input type="checkbox" disabled><span data-zh>额外访客名额：可用</span><span data-en>Extra guest spot: Available</span></label></td><td>$80.85</td></tr>
+    <tr><td><span data-zh>11月29日周日</span><span data-en>Sun, Nov 29</span></td><td>2:00–4:00 PM</td><td><span data-zh>2号场</span><span data-en>Court 2</span></td><td><span data-zh>竞技</span><span data-en>Competitive</span></td><td><label class="guest"><input type="checkbox" disabled><span data-zh>额外访客名额：可用</span><span data-en>Extra guest spot: Available</span></label></td><td>$80.85</td></tr>
   </table>
   <div class="month-total"><span data-zh>2026年11月小计：$565.95（7 场）</span><span data-en>Nov 2026 subtotal: $565.95 (7 bookings)</span></div>
   </div>
@@ -126,11 +133,12 @@
       <th><span data-zh>时间</span><span data-en>Time</span></th>
       <th><span data-zh>场地</span><span data-en>Court</span></th>
       <th><span data-zh>类型</span><span data-en>Type</span></th>
+      <th><span data-zh>访客</span><span data-en>Guest</span></th>
       <th><span data-zh>费用</span><span data-en>Cost</span></th>
     </tr>
-    <tr><td><span data-zh>12月6日周日</span><span data-en>Sun, Dec 6</span></td><td>4:00–6:00 PM</td><td><span data-zh>1号场</span><span data-en>Court 1</span></td><td><span data-zh>竞技</span><span data-en>Competitive</span></td><td>$80.85</td></tr>
-    <tr><td><span data-zh>12月10日周四</span><span data-en>Thu, Dec 10</span></td><td>6:00–8:00 PM</td><td><span data-zh>3号场</span><span data-en>Court 3</span></td><td><span data-zh>休闲</span><span data-en>Casual</span></td><td>$80.85</td></tr>
-    <tr><td><span data-zh>12月12日周六</span><span data-en>Sat, Dec 12</span></td><td>4:00–6:00 PM</td><td><span data-zh>3号场</span><span data-en>Court 3</span></td><td><span data-zh>竞技</span><span data-en>Competitive</span></td><td>$80.85</td></tr>
+    <tr><td><span data-zh>12月6日周日</span><span data-en>Sun, Dec 6</span></td><td>4:00–6:00 PM</td><td><span data-zh>1号场</span><span data-en>Court 1</span></td><td><span data-zh>竞技</span><span data-en>Competitive</span></td><td><label class="guest"><input type="checkbox" disabled><span data-zh>额外访客名额：可用</span><span data-en>Extra guest spot: Available</span></label></td><td>$80.85</td></tr>
+    <tr><td><span data-zh>12月10日周四</span><span data-en>Thu, Dec 10</span></td><td>6:00–8:00 PM</td><td><span data-zh>3号场</span><span data-en>Court 3</span></td><td><span data-zh>休闲</span><span data-en>Casual</span></td><td><label class="guest"><input type="checkbox" disabled><span data-zh>额外访客名额：可用</span><span data-en>Extra guest spot: Available</span></label></td><td>$80.85</td></tr>
+    <tr><td><span data-zh>12月12日周六</span><span data-en>Sat, Dec 12</span></td><td>4:00–6:00 PM</td><td><span data-zh>3号场</span><span data-en>Court 3</span></td><td><span data-zh>竞技</span><span data-en>Competitive</span></td><td><label class="guest"><input type="checkbox" disabled checked><span data-zh>额外访客名额：已定（Haijie 的访客）</span><span data-en>Extra guest spot: Taken (guest by Haijie)</span></label></td><td>$80.85</td></tr>
   </table>
   <div class="month-total"><span data-zh>2026年12月小计：$242.55（3 场）</span><span data-en>Dec 2026 subtotal: $242.55 (3 bookings)</span></div>
   </div>
