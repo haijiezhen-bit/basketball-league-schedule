@@ -43,6 +43,11 @@
   ul.rules { background: #fff; border-radius: 12px; padding: 16px 18px 16px 36px; box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 15px; }
   ul.rules li { margin-bottom: 8px; }
   ul.rules li:last-child { margin-bottom: 0; }
+  .rosters { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 560px) { .rosters { grid-template-columns: 1fr; } }
+  .roster { background: #fff; border-radius: 12px; padding: 16px 18px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .roster h3 { font-size: 17px; margin-bottom: 8px; }
+  .roster ul { list-style: none; font-size: 15px; line-height: 1.9; }
   .notes { background: #fff7ed; border-radius: 12px; padding: 16px 18px; font-size: 15px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
   .notes div { margin-bottom: 6px; }
   .notes div:last-child { margin-bottom: 0; }
@@ -91,6 +96,45 @@
     <div class="meta"><span data-zh>场地费 $80.85（已付）</span><span data-en>Court rental $80.85 (paid)</span></div>
     <span class="badge comp"><span data-zh>竞技</span><span data-en>Competitive</span></span>
     <label class="guest" data-guest-date="2026-12-12"><input type="checkbox" class="guest-check" disabled checked><span data-zh class="guest-label-zh">额外访客名额（仅1个）：已用（Haijie 的访客）</span><span data-en class="guest-label-en">Extra guest spot (only 1): Used (guest by Haijie)</span></label>
+  </div>
+
+
+  <h2><span data-zh>新赛季阵容</span><span data-en>New Season Rosters</span></h2>
+  <div class="rosters">
+    <div class="roster">
+      <h3><span data-zh>黑队</span><span data-en>Black Team</span></h3>
+      <ul>
+        <li>张楠</li>
+        <li>库里</li>
+        <li>林桂</li>
+        <li>Kin</li>
+        <li>小马</li>
+        <li>张韬</li>
+        <li>海杰</li>
+        <li>Barry</li>
+        <li>Jeff</li>
+        <li>老江</li>
+        <li>David</li>
+        <li>Bruce</li>
+      </ul>
+    </div>
+    <div class="roster">
+      <h3><span data-zh>白队</span><span data-en>White Team</span></h3>
+      <ul>
+        <li>Jack</li>
+        <li>William</li>
+        <li>刘玉灿</li>
+        <li>一刀</li>
+        <li>一郎</li>
+        <li>麦迪</li>
+        <li>Larry</li>
+        <li>max</li>
+        <li>老王</li>
+        <li>法拉里</li>
+        <li>张林</li>
+        <li>Howard</li>
+      </ul>
+    </div>
   </div>
 
   <h2><span data-zh>过去比赛</span><span data-en>Past Games</span></h2>
