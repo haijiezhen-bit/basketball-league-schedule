@@ -43,11 +43,15 @@
   ul.rules { background: #fff; border-radius: 12px; padding: 16px 18px 16px 36px; box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 15px; }
   ul.rules li { margin-bottom: 8px; }
   ul.rules li:last-child { margin-bottom: 0; }
-  .rosters { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  @media (max-width: 560px) { .rosters { grid-template-columns: 1fr; } }
-  .roster { background: #fff; border-radius: 12px; padding: 16px 18px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
-  .roster h3 { font-size: 17px; margin-bottom: 8px; }
-  .roster ul { list-style: none; font-size: 15px; line-height: 1.9; }
+  .rosters { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .roster { background: #fff; border-radius: 12px; padding: 12px 14px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .roster h3 { font-size: 15px; margin-bottom: 8px; display: flex; align-items: center; gap: 6px; }
+  .roster h3 .dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; flex: none; }
+  .roster.black h3 .dot { background: #222; }
+  .roster.white h3 .dot { background: #fff; border: 1.5px solid #bbb; }
+  .roster .count { color: #9a938c; font-size: 12px; font-weight: 400; margin-left: auto; }
+  .roster ul { list-style: none; display: flex; flex-wrap: wrap; gap: 5px; }
+  .roster li { background: #f4f1ec; border-radius: 999px; padding: 3px 9px; font-size: 13px; line-height: 1.5; white-space: nowrap; }
   .notes { background: #fff7ed; border-radius: 12px; padding: 16px 18px; font-size: 15px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
   .notes div { margin-bottom: 6px; }
   .notes div:last-child { margin-bottom: 0; }
@@ -101,8 +105,8 @@
 
   <h2><span data-zh>新赛季阵容</span><span data-en>New Season Rosters</span></h2>
   <div class="rosters">
-    <div class="roster">
-      <h3><span data-zh>黑队</span><span data-en>Black Team</span></h3>
+    <div class="roster black">
+      <h3><span class="dot"></span><span data-zh>黑队</span><span data-en>Black Team</span><span class="count">12</span></h3>
       <ul>
         <li>张楠</li>
         <li>库里</li>
@@ -118,8 +122,8 @@
         <li>Bruce</li>
       </ul>
     </div>
-    <div class="roster">
-      <h3><span data-zh>白队</span><span data-en>White Team</span></h3>
+    <div class="roster white">
+      <h3><span class="dot"></span><span data-zh>白队</span><span data-en>White Team</span><span class="count">12</span></h3>
       <ul>
         <li>Jack</li>
         <li>William</li>
@@ -198,7 +202,7 @@
     <div><span data-zh>⏱️ 请提前几分钟到场热身，准时开打。</span><span data-en>⏱️ Arrive a few minutes early to warm up; games start on time.</span></div>
   </div>
 
-  <footer><span data-zh>最后更新：2026年12月7日</span><span data-en>Last updated: Dec 7, 2026</span></footer>
+  <footer><span data-zh>最后更新：2026年12月10日</span><span data-en>Last updated: Dec 10, 2026</span></footer>
 </div>
 <script>
   function setLang(l) {
