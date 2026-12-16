@@ -39,7 +39,14 @@
   .month-panel.active { display: block; }
   .month-total { text-align: right; color: #6b625c; font-size: 13px; margin-top: 8px; }
   .total { font-size: 26px; font-weight: 800; }
-  .fees { color: #6b625c; font-size: 13px; margin-top: 8px; line-height: 1.8; }
+  .fees { color: #3f3833; font-size: 14px; margin-top: 10px; }
+  .ledger { width: 100%; border-collapse: collapse; }
+  .ledger td { padding: 5px 4px; border-bottom: 1px solid #f0e9e2; }
+  .ledger td.amt { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ledger tr.head td, .ledger tr.balance td { font-weight: 700; font-size: 15px; }
+  .ledger tr.balance td { border-top: 2px solid #d8d2cb; border-bottom: none; }
+  .ledger .plus { color: #15803d; } .ledger .minus { color: #b91c1c; }
+  .fees .updated { color: #6b625c; font-size: 12px; margin-top: 6px; }
   ul.rules { background: #fff; border-radius: 12px; padding: 16px 18px 16px 36px; box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 15px; }
   ul.rules li { margin-bottom: 8px; }
   ul.rules li:last-child { margin-bottom: 0; }
@@ -211,8 +218,8 @@
     <div><span data-zh>累计场地费用（12 场）</span><span data-en>Total court cost (12 bookings)</span></div>
     <div class="total">$970.20</div>
     <div class="fees">
-      <span data-zh>会员费共收 $4,448 · 当前结余 $3,541 · 访客费共 $24（11月8日、11月20日和12月12日各一位访客，每场 $8）<br>最后更新：2026年12月14日</span>
-      <span data-en>Total fees collected from members $4,448 · Current balance $3,541 · Guest fees so far $24 (three guests, Nov 8, Nov 20 and Dec 12, $8 per game)<br>Last updated: Dec 14, 2026</span>
+      <span data-zh><table class="ledger"><tr class="head"><td>会员费共收</td><td class="amt">$4,568</td></tr><tr><td>11月8日周日 · 访客费</td><td class="amt plus">+$8</td></tr><tr><td>11月20日周五 · 访客费</td><td class="amt plus">+$8</td></tr><tr><td>12月12日周六 · 访客费</td><td class="amt plus">+$8</td></tr><tr><td>11月7日周六 · 场地费</td><td class="amt minus">−$81</td></tr><tr><td>11月8日周日 · 场地费</td><td class="amt minus">−$81</td></tr><tr><td>11月15日周日 · 场地费</td><td class="amt minus">−$81</td></tr><tr><td>11月20日周五 · 场地费</td><td class="amt minus">−$81</td></tr><tr><td>11月20日周五 · 比赛用球</td><td class="amt minus">−$73</td></tr><tr><td>11月22日周日 · 场地费</td><td class="amt minus">−$81</td></tr><tr><td>11月25日周三 · 场地费</td><td class="amt minus">−$81</td></tr><tr><td>11月29日周日 · 场地费</td><td class="amt minus">−$81</td></tr><tr><td>12月6日周日 · 场地费</td><td class="amt minus">−$81</td></tr><tr><td>12月10日周四 · 场地费</td><td class="amt minus">−$81</td></tr><tr><td>12月12日周六 · 场地费</td><td class="amt minus">−$81</td></tr><tr><td>12月13日周日 · 用品</td><td class="amt minus">−$48</td></tr><tr><td>12月20日周日 · 场地费</td><td class="amt minus">−$81</td></tr><tr class="balance"><td>当前结余</td><td class="amt">$3,580</td></tr></table><div class="updated">最后更新：2026年12月16日</div></span>
+      <span data-en><table class="ledger"><tr class="head"><td>Fees collected from members</td><td class="amt">$4,568</td></tr><tr><td>Sun, Nov 8 · Guest Fee</td><td class="amt plus">+$8</td></tr><tr><td>Fri, Nov 20 · Guest Fee</td><td class="amt plus">+$8</td></tr><tr><td>Sat, Dec 12 · Guest Fee</td><td class="amt plus">+$8</td></tr><tr><td>Sat, Nov 7 · Court Rental</td><td class="amt minus">−$81</td></tr><tr><td>Sun, Nov 8 · Court Rental</td><td class="amt minus">−$81</td></tr><tr><td>Sun, Nov 15 · Court Rental</td><td class="amt minus">−$81</td></tr><tr><td>Fri, Nov 20 · Court Rental</td><td class="amt minus">−$81</td></tr><tr><td>Fri, Nov 20 · Game Ball</td><td class="amt minus">−$73</td></tr><tr><td>Sun, Nov 22 · Court Rental</td><td class="amt minus">−$81</td></tr><tr><td>Wed, Nov 25 · Court Rental</td><td class="amt minus">−$81</td></tr><tr><td>Sun, Nov 29 · Court Rental</td><td class="amt minus">−$81</td></tr><tr><td>Sun, Dec 6 · Court Rental</td><td class="amt minus">−$81</td></tr><tr><td>Thu, Dec 10 · Court Rental</td><td class="amt minus">−$81</td></tr><tr><td>Sat, Dec 12 · Court Rental</td><td class="amt minus">−$81</td></tr><tr><td>Sun, Dec 13 · Supply</td><td class="amt minus">−$48</td></tr><tr><td>Sun, Dec 20 · Court Rental</td><td class="amt minus">−$81</td></tr><tr class="balance"><td>Current balance</td><td class="amt">$3,580</td></tr></table><div class="updated">Last updated: Dec 16, 2026</div></span>
     </div>
   </div>
 
