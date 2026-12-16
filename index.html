@@ -63,6 +63,8 @@
   .stats-acc { background: #fff; border-radius: 12px; box-shadow: 0 1px 3px rgba(0,0,0,.06); margin-top: 12px; overflow: hidden; }
   .stats-acc-head { width: 100%; border: none; background: #fff; padding: 14px 16px; font-size: 15px; font-weight: 700; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center; color: #1f1a17; }
   .stats-acc-body { padding: 0 12px 12px; }
+  .stats-embedded td { padding: 0; border-bottom: none; }
+  .stats-embedded .stats-acc { margin: 0 0 10px; box-shadow: none; border: 1px solid #eee5dc; }
   .stats-more-btn { display: block; width: 100%; border: 1px solid #d8d2cb; background: #faf7f4; color: #c2410c; padding: 9px; font-size: 14px; font-weight: 700; border-radius: 8px; cursor: pointer; margin-top: 4px; }
   .notes { background: #fff7ed; border-radius: 12px; padding: 16px 18px; font-size: 15px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
   .notes div { margin-bottom: 6px; }
@@ -188,9 +190,7 @@
     <tr><td><span data-zh>12月6日周日</span><span data-en>Sun, Dec 6</span></td><td>4:00–6:00 PM</td><td></td><td>$80.85</td></tr>
     <tr><td><span data-zh>12月10日周四</span><span data-en>Thu, Dec 10</span></td><td>6:00–8:00 PM</td><td><label class="guest" data-guest-date="2026-12-10"><input type="checkbox" class="guest-check" disabled><span data-zh class="guest-label-zh">额外访客名额（仅1个）：可用</span><span data-en class="guest-label-en">Extra guest spot (only 1): Available</span></label></td><td>$80.85</td></tr>
     <tr><td><span data-zh>12月12日周六</span><span data-en>Sat, Dec 12</span></td><td>4:00–6:00 PM</td><td><label class="guest" data-guest-date="2026-12-12"><input type="checkbox" class="guest-check" disabled checked><span data-zh class="guest-label-zh">额外访客名额（仅1个）：已用（Haijie 的访客）</span><span data-en class="guest-label-en">Extra guest spot (only 1): Used (guest by Haijie)</span></label></td><td>$80.85</td></tr>
-  </table>
-  <div class="month-total"><span data-zh>2026年12月小计：$242.55（3 场）</span><span data-en>Dec 2026 subtotal: $242.55 (3 bookings)</span></div>
-  <div class="stats-acc">
+    <tr class="stats-embedded"><td colspan="4">  <div class="stats-acc">
     <button class="stats-acc-head" onclick="toggleStats('stats-2026-12-12', this)"><span><span data-zh>12月12日周六 技术统计 · 黑队 112 : 100 白队</span><span data-en>Sat, Dec 12 Stats · Black 112 : 100 White</span></span><span class="acc-arrow">▾</span></button>
     <div class="stats-acc-body" id="stats-2026-12-12">
   <div class="stats-head"><h3><span data-zh>白队技术统计</span><span data-en>White Team Stats</span></h3><span class="score"><span data-zh>100 分 · 命中率 30.9% · 篮板 75 · 助攻 12</span><span data-en>100 pts · FG 30.9% · REB 75 · AST 12</span></span></div>
@@ -204,7 +204,10 @@
   <div class="stats-wrap"><table><tr><th><span data-zh>球员</span><span data-en>Player</span></th><th><span data-zh>得分</span><span data-en>PTS</span></th><th><span data-zh>两分</span><span data-en>2P</span></th><th>2P%</th><th><span data-zh>三分</span><span data-en>3P</span></th><th>3P%</th><th><span data-zh>总命中率</span><span data-en>FG%</span></th><th><span data-zh>前板</span><span data-en>ORB</span></th><th><span data-zh>后板</span><span data-en>DRB</span></th><th><span data-zh>篮板</span><span data-en>REB</span></th><th><span data-zh>助攻</span><span data-en>AST</span></th><th><span data-zh>抢断</span><span data-en>STL</span></th><th><span data-zh>盖帽</span><span data-en>BLK</span></th><th><span data-zh>失误</span><span data-en>TOV</span></th></tr><tr><td>海杰</td><td><b>24</b></td><td>12/22</td><td>54.5%</td><td>0/1</td><td>0.0%</td><td>52.2%</td><td>5</td><td>13</td><td>18</td><td>4</td><td>2</td><td>3</td><td>6</td></tr><tr><td>库里</td><td><b>15</b></td><td>3/8</td><td>37.5%</td><td>3/14</td><td>21.4%</td><td>27.3%</td><td>5</td><td>6</td><td>11</td><td>2</td><td>0</td><td>0</td><td>0</td></tr><tr><td>张楠</td><td><b>8</b></td><td>4/7</td><td>57.1%</td><td>0/1</td><td>0.0%</td><td>50.0%</td><td>9</td><td>7</td><td>16</td><td>3</td><td>0</td><td>0</td><td>0</td></tr><tr><td>老姜</td><td><b>6</b></td><td>3/12</td><td>25.0%</td><td>0/2</td><td>0.0%</td><td>21.4%</td><td>4</td><td>1</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>David</td><td><b>4</b></td><td>2/4</td><td>50.0%</td><td>0/7</td><td>0.0%</td><td>18.2%</td><td>3</td><td>4</td><td>7</td><td>2</td><td>0</td><td>0</td><td>4</td></tr><tr><td>威廉</td><td><b>0</b></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr class="total-row"><td><span data-zh>合计</span><span data-en>Total</span></td><td>112</td><td>50/97</td><td>51.5%</td><td>4/34</td><td>11.8%</td><td>41.2%</td><td>30</td><td>48</td><td>78</td><td>17</td><td>3</td><td>4</td><td>20</td></tr></table></div>
     </div>
     <button class="stats-more-btn" onclick="toggleStatsMore('stats-2026-12-12-more', this)"><span data-zh>查看更多 ▾</span><span data-en>See more ▾</span></button>
-    </div></div>
+    </div></div></td></tr>
+  </table>
+  <div class="month-total"><span data-zh>2026年12月小计：$242.55（3 场）</span><span data-en>Dec 2026 subtotal: $242.55 (3 bookings)</span></div>
+
   </div>
 
   <h2><span data-zh>费用总览</span><span data-en>Cost Overview</span></h2>
